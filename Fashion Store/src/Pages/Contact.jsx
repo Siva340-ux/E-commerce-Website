@@ -28,7 +28,7 @@ export default function Contact() {
           <strong>Email:</strong> support@fashionstore.com
         </p>
         <p>
-          <strong>Phone:</strong> +91 123 456 7890
+          <strong>Phone:</strong> +91 7806801454
         </p>
         <p>
           <strong>Address:</strong> 123 Fashion Avenue, Style City, India

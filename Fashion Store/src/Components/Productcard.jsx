@@ -13,7 +13,7 @@ export default function ProductCard({ product, addToCart }) {
         <div className="buttons">
           <button onClick={() => addToCart(product)}>Add to Cart</button>
           <a
-            href={`https://wa.me/1234567890?text=I'm%20interested%20in%20buying%20${encodeURIComponent(
+            href={`https://wa.me/7806801454?text=I'm%20interested%20in%20buying%20${encodeURIComponent(
               product.name
             )}`}
             target="_blank"
